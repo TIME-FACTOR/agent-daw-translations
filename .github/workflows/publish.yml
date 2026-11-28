@@ -1,9 +1,9 @@
 # SPDX-License-Identifier: AGPL-3.0-only
-# Publishes what Nota reads, on the `published` branch: Nota's English references (pulled from
+# Publishes what Agent DAW reads, on the `published` branch: Agent DAW's English references (pulled from
 # its release tags and develop) and index.json, with each language file pinned at the main
-# commit that holds it (Nota downloads <commit>/<path>, so a file always matches its sha256).
+# commit that holds it (Agent DAW downloads <commit>/<path>, so a file always matches its sha256).
 # main stays under pull requests with no bypass; only this workflow writes `published`, which
-# holds generated files only. Runs after every merge, daily (new Nota releases), and on demand.
+# holds generated files only. Runs after every merge, daily (new Agent DAW releases), and on demand.
 name: Publish
 
 on:
@@ -43,12 +43,12 @@ jobs:
           mkdir -p reference
           if [ -d published/reference ]; then cp published/reference/*.json reference/ 2>/dev/null || true; fi
           if [ -f published/index.json ]; then cp published/index.json index.json; fi
-      - name: Pull Nota's English references
+      - name: Pull Agent DAW's English references
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 tools/sync_references.py
       - name: Check languages and write index.json
-        # The language files are published from main's HEAD: Nota fetches <commit>/languages/….
+        # The language files are published from main's HEAD: Agent DAW fetches <commit>/languages/….
         run: python3 tools/validate.py --write-index "$(git rev-parse HEAD)"
       - name: Commit to published
         run: |

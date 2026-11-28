@@ -22,7 +22,7 @@ import urllib.error
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-REPO = os.environ.get("NOTA_REPO", "nota-daw/nota")
+REPO = os.environ.get("NOTA_REPO", "TIME-FACTOR/agent-daw")
 EN_PATH = "src/managed/Nota.Application/Localization/en.json"
 TAG_RE = re.compile(r"^v(\d+\.\d+\.\d+)$")
 

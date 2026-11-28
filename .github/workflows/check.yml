@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-only
-# Checks every pull request: the checker against its fixtures (the same verdicts Nota's smoke
-# test holds), then every language against Nota's English references, pulled fresh so a
-# translation is checked against the texts Nota has today.
+# Checks every pull request: the checker against its fixtures (the same verdicts Agent DAW's smoke
+# test holds), then every language against Agent DAW's English references, pulled fresh so a
+# translation is checked against the texts Agent DAW has today.
 name: Check
 
 on:
@@ -23,7 +23,7 @@ jobs:
           python-version: "3.12"
       - name: The checker agrees with its fixtures
         run: python3 tools/validate.py --fixtures tools/fixtures
-      - name: Pull Nota's English references
+      - name: Pull Agent DAW's English references
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 tools/sync_references.py
