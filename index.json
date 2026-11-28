@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "generated": "2026-11-28T17:28:03Z",
+  "generated": "2026-11-28T20:15:54Z",
   "references": {
     "0.59.1": "3c1378e92a423569",
     "0.59.2": "f78e8241e9ba25e8",
@@ -9,41 +9,41 @@
     "0.60.3": "8391b66c4d6e0777",
     "0.60.4": "8391b66c4d6e0777",
     "0.61.1": "384a2d5e9f395194",
-    "develop": "82983243fae86e10"
+    "develop": "3a2b8c29a08b6762"
   },
   "languages": [
     {
       "code": "cs",
       "name": "Čeština",
-      "version": 2,
-      "commit": "e318e4a603e73b34fc6e6c513a2e2550326fd2a6",
+      "version": 3,
+      "commit": "219cda2ef2071c8b22604b626ec7ca942071131b",
       "path": "languages/cs.json",
-      "size": 378072,
-      "sha256": "d00f89134861bc37fad74523a8f053684511d9465ea91b831e1bfc4b503c4d8d",
+      "size": 379760,
+      "sha256": "c48ecfdb839fd719ed070fc5c3365f97e6f8afc33202cfb9038b74cd881498a4",
       "coverage": {
         "3c1378e92a423569": 92,
         "f78e8241e9ba25e8": 92,
         "3d6aecabec3cefd3": 100,
         "8391b66c4d6e0777": 98,
         "384a2d5e9f395194": 90,
-        "82983243fae86e10": 93
+        "3a2b8c29a08b6762": 91
       }
     },
     {
       "code": "fr",
       "name": "Français",
-      "version": 6,
-      "commit": "e318e4a603e73b34fc6e6c513a2e2550326fd2a6",
+      "version": 7,
+      "commit": "219cda2ef2071c8b22604b626ec7ca942071131b",
       "path": "languages/fr.json",
-      "size": 408005,
-      "sha256": "048a44884c47fc58180076d05960062dce196e01980565035442d4357c5dc234",
+      "size": 409778,
+      "sha256": "be43be6c8d7e6bd51ad0e925b6c848bc9724d455278fbebbf78514854db14796",
       "coverage": {
         "3c1378e92a423569": 100,
         "f78e8241e9ba25e8": 100,
         "3d6aecabec3cefd3": 95,
         "8391b66c4d6e0777": 94,
         "384a2d5e9f395194": 87,
-        "82983243fae86e10": 89
+        "3a2b8c29a08b6762": 87
       }
     },
     {
@@ -60,41 +60,41 @@
         "3d6aecabec3cefd3": 4,
         "8391b66c4d6e0777": 4,
         "384a2d5e9f395194": 4,
-        "82983243fae86e10": 4
+        "3a2b8c29a08b6762": 4
       }
     },
     {
       "code": "ru",
       "name": "Русский",
-      "version": 9,
-      "commit": "e318e4a603e73b34fc6e6c513a2e2550326fd2a6",
+      "version": 10,
+      "commit": "219cda2ef2071c8b22604b626ec7ca942071131b",
       "path": "languages/ru.json",
-      "size": 466553,
-      "sha256": "60919dda23adfb3871caffb45bdd31c63e7b8ef3ca5c5f0f74b164a4c5b28475",
+      "size": 468911,
+      "sha256": "a25e65ca7d45ee7c36d1cf87f51b6866975f7fc3793e0bbdf187d8e6723d45c2",
       "coverage": {
         "3c1378e92a423569": 96,
         "f78e8241e9ba25e8": 94,
         "3d6aecabec3cefd3": 80,
         "8391b66c4d6e0777": 80,
         "384a2d5e9f395194": 80,
-        "82983243fae86e10": 81
+        "3a2b8c29a08b6762": 80
       }
     },
     {
       "code": "zh",
       "name": "简体中文",
-      "version": 2,
-      "commit": "e318e4a603e73b34fc6e6c513a2e2550326fd2a6",
+      "version": 3,
+      "commit": "219cda2ef2071c8b22604b626ec7ca942071131b",
       "path": "languages/zh.json",
-      "size": 378092,
-      "sha256": "544a9a8bc86e4367d371d141fe479389fcfc5d42a02e0560a1eb318668770410",
+      "size": 379718,
+      "sha256": "00e1afab419531d12386f357c7beca11982c10647283e96bf06eb9d259bb7b17",
       "coverage": {
         "3c1378e92a423569": 92,
         "f78e8241e9ba25e8": 92,
         "3d6aecabec3cefd3": 99,
         "8391b66c4d6e0777": 100,
         "384a2d5e9f395194": 98,
-        "82983243fae86e10": 99
+        "3a2b8c29a08b6762": 98
       }
     }
   ]
