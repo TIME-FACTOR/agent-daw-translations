@@ -4601,6 +4601,24 @@
     "whats_new.got_it": "Rozumím",
     "whats_new.no_release_notes_available": "Nejsou k dispozici žádné poznámky release.",
     "whats_new.nota": "Agent DAW {0}",
-    "whats_new.whats_new_in_nota": "Co je nového v Agent DAW"
+    "whats_new.whats_new_in_nota": "Co je nového v Agent DAW",
+    "preferences.match_agent_one": "Jako Agent One",
+    "preferences.match_agent_one_unknown": "Agent One používá „{0}“, který Agent DAW nemá — zůstává současný skin",
+    "preferences.match_agent_one_waiting": "Agent One zatím nesdílel svůj skin — otevřete Agent One na tomto počítači, nebo vyberte skin níže",
+    "preferences.match_agent_one_wearing": "Používá {0}, stejně jako Agent One · výběrem skinu níže sledování skončí",
+    "support.report_problem": "Nahlásit problém…",
+    "support.report_problem_title": "Nahlásit problém",
+    "support.report.title": "Hlášení problému z Agent DAW",
+    "support.report.what_happened": "Co se stalo:",
+    "support.report.what_expected": "Co jsem očekával/a:",
+    "support.report.facts": "Agent DAW {0} · jádro {1} · {2}",
+    "support.no_agent_one": "Podpora Agent DAW funguje přes Agent One. Nainstalujte desktopovou aplikaci Agent One, jednou ji otevřete a pak znovu zvolte Nápověda → Nahlásit problém. Nic nebylo odesláno.",
+    "support.couldnt_open": "Agent One se neotevřel. Otevřete desktopovou aplikaci Agent One a pak znovu zvolte Nápověda → Nahlásit problém. Nic nebylo odesláno.",
+    "support.get_agent_one": "Získat Agent One",
+    "studios.banner_shared": "Sdílené studio je schválená hlavní verze. Chcete-li ho změnit, proveďte změnu v Mém studiu a odešlete ji jako návrh.",
+    "studios.my": "Moje studio",
+    "studios.pending_update": "Čeká novější hlavní verze; načte se, až se přehrávání zastaví.",
+    "studios.shared": "Sdílené studio",
+    "studios.switch_failed": "Nelze přepnout na {0}: {1}"
   }
 }

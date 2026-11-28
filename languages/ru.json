@@ -4333,6 +4333,24 @@
     "whats_new.got_it": "Понятно",
     "whats_new.no_release_notes_available": "Примечаний к выпуску нет.",
     "whats_new.nota": "Agent DAW {0}",
-    "whats_new.whats_new_in_nota": "Что нового в Agent DAW"
+    "whats_new.whats_new_in_nota": "Что нового в Agent DAW",
+    "preferences.match_agent_one": "Как в Agent One",
+    "preferences.match_agent_one_unknown": "В Agent One выбран «{0}», которого нет в Agent DAW, — текущий скин остаётся",
+    "preferences.match_agent_one_waiting": "Agent One ещё не сообщил свой скин — откройте Agent One на этом компьютере или выберите скин ниже",
+    "preferences.match_agent_one_wearing": "{0}, как в Agent One · выбор скина ниже отключает следование",
+    "support.report_problem": "Сообщить о проблеме…",
+    "support.report_problem_title": "Сообщить о проблеме",
+    "support.report.title": "Сообщение о проблеме из Agent DAW",
+    "support.report.what_happened": "Что произошло:",
+    "support.report.what_expected": "Чего я ожидал:",
+    "support.report.facts": "Agent DAW {0} · движок {1} · {2}",
+    "support.no_agent_one": "Поддержка Agent DAW работает через Agent One. Установите приложение Agent One для компьютера, откройте его один раз, затем снова выберите «Справка → Сообщить о проблеме». Ничего не отправлено.",
+    "support.couldnt_open": "Agent One не открылся. Откройте приложение Agent One для компьютера, затем снова выберите «Справка → Сообщить о проблеме». Ничего не отправлено.",
+    "support.get_agent_one": "Скачать Agent One",
+    "studios.banner_shared": "Общая студия — утверждённая основная версия. Чтобы изменить её, внесите изменение в «Моей студии» и отправьте его как предложение.",
+    "studios.my": "Моя студия",
+    "studios.pending_update": "Ждёт более новая основная версия; она загрузится, когда воспроизведение остановится.",
+    "studios.shared": "Общая студия",
+    "studios.switch_failed": "Не удалось переключиться на {0}: {1}"
   }
 }

@@ -4974,6 +4974,24 @@
     "controllers.setup.tempo_down_word": "BPM −",
     "controllers.setup.tempo_up_word": "BPM +",
     "controllers.setup.finish": "完成",
-    "controllers.pages.save": "保存"
+    "controllers.pages.save": "保存",
+    "preferences.match_agent_one": "跟随 Agent One",
+    "preferences.match_agent_one_unknown": "Agent One 正在使用“{0}”，Agent DAW 没有这个皮肤——保留当前皮肤",
+    "preferences.match_agent_one_waiting": "Agent One 尚未共享它的皮肤——请在这台电脑上打开 Agent One，或在下方选择一个皮肤",
+    "preferences.match_agent_one_wearing": "正在使用 {0}，与 Agent One 相同 · 在下方选择皮肤即停止跟随",
+    "support.report_problem": "报告问题…",
+    "support.report_problem_title": "报告问题",
+    "support.report.title": "来自 Agent DAW 的问题报告",
+    "support.report.what_happened": "发生了什么：",
+    "support.report.what_expected": "我期望的结果：",
+    "support.report.facts": "Agent DAW {0} · 引擎 {1} · {2}",
+    "support.no_agent_one": "Agent DAW 的支持通过 Agent One 提供。请安装 Agent One 桌面应用并打开一次，然后再次选择“帮助 → 报告问题”。尚未发送任何内容。",
+    "support.couldnt_open": "Agent One 没有打开。请打开 Agent One 桌面应用，然后再次选择“帮助 → 报告问题”。尚未发送任何内容。",
+    "support.get_agent_one": "获取 Agent One",
+    "studios.banner_shared": "共享工作室是已批准的主版本。要修改它，请在“我的工作室”中修改，并作为提案提交。",
+    "studios.my": "我的工作室",
+    "studios.pending_update": "有更新的主版本在等待；播放停止后会加载。",
+    "studios.shared": "共享工作室",
+    "studios.switch_failed": "无法切换到 {0}：{1}"
   }
 }

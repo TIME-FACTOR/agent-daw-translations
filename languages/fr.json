@@ -4484,6 +4484,24 @@
     "whats_new.got_it": "Compris",
     "whats_new.no_release_notes_available": "Aucune note de version disponible.",
     "whats_new.nota": "Agent DAW {0}",
-    "whats_new.whats_new_in_nota": "Nouveautés d’Agent DAW"
+    "whats_new.whats_new_in_nota": "Nouveautés d’Agent DAW",
+    "preferences.match_agent_one": "Comme Agent One",
+    "preferences.match_agent_one_unknown": "Agent One porte « {0} », qu’Agent DAW n’a pas — le skin actuel est conservé",
+    "preferences.match_agent_one_waiting": "Agent One n’a pas encore partagé son skin — ouvrez Agent One sur cet ordinateur, ou choisissez un skin ci-dessous",
+    "preferences.match_agent_one_wearing": "Porte {0}, comme Agent One · choisir un skin ci-dessous arrête de suivre",
+    "support.report_problem": "Signaler un problème…",
+    "support.report_problem_title": "Signaler un problème",
+    "support.report.title": "Rapport de problème depuis Agent DAW",
+    "support.report.what_happened": "Ce qui s’est passé :",
+    "support.report.what_expected": "Ce que j’attendais :",
+    "support.report.facts": "Agent DAW {0} · moteur {1} · {2}",
+    "support.no_agent_one": "Le support d’Agent DAW passe par Agent One. Installez l’application de bureau Agent One, ouvrez-la une fois, puis choisissez à nouveau Aide → Signaler un problème. Rien n’a été envoyé.",
+    "support.couldnt_open": "Agent One ne s’est pas ouvert. Ouvrez l’application de bureau Agent One, puis choisissez à nouveau Aide → Signaler un problème. Rien n’a été envoyé.",
+    "support.get_agent_one": "Obtenir Agent One",
+    "studios.banner_shared": "Le Studio partagé est la version maîtresse approuvée. Pour le modifier, faites la modification dans Mon Studio et soumettez-la comme proposition.",
+    "studios.my": "Mon Studio",
+    "studios.pending_update": "Une version maîtresse plus récente attend ; elle se charge à l’arrêt de la lecture.",
+    "studios.shared": "Studio partagé",
+    "studios.switch_failed": "Impossible de passer à {0} : {1}"
   }
 }
